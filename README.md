@@ -1,0 +1,54 @@
+# Hi, I'm Joel Garland — Xgo 👋
+
+I'm Joel Garland, from Coolum, Queensland, Australia. I build things under the **Xgo** brand — games, apps, and smart contracts — with one purpose: to help people and make lives better, safely and securely.
+
+Everything here is original work, built and tested to work properly. Demos are labelled as demos, and nothing here is a claim to real money, real banking, or a real licence unless it says so in writing.
+
+## 🎮 Games I build
+
+| Game | What it is | Repo |
+|---|---|---|
+| **Ned Kelly: Future Killer** | Original third-person outback action game — 2K graphics, AI v2.0, GTA-style missions and driving | [Xgo-Ned-Kelly-Future-Killer](https://github.com/mrj101-dotcom/Xgo-Ned-Kelly-Future-Killer) |
+| **Coastal Legends** | Original GTA-style coastal city game — 10 missions, third-person, wanted stars, HUD | [Xgo-Coastal-Legends](https://github.com/mrj101-dotcom/Xgo-Coastal-Legends) |
+| **Marlin Cay Rescue** | Original 2D island rescue game — play Tilly Banks, rescue walkers, relight the lighthouse across 6 levels | [Xgo-Marlin-Cay-Rescue](https://github.com/mrj101-dotcom/Xgo-Marlin-Cay-Rescue) |
+| **Outback Dash** | Original endless runner — crypto coins in-game only, combos, levels | [Xgo-Outback-Dash](https://github.com/mrj101-dotcom/Xgo-Outback-Dash) |
+| **Xgo Games Hub** | One app for all the games above | [Xgo-Games-Hub](https://github.com/mrj101-dotcom/Xgo-Games-Hub) |
+
+## 💱 Xgo Exchange (demo)
+
+A demo crypto exchange — AUD spot only, A$10,000 virtual funds, no real money, no real trading.
+
+- [Xgo-Exchange-Demo](https://github.com/mrj101-dotcom/Xgo-Exchange-Demo) — live demo: https://mrj101-dotcom.github.io/Xgo-Exchange-Demo/app/?v=1000.0
+
+## ⛓️ Smart contracts
+
+Original, unaudited, educational contracts — testnet first, no mainnet deployment, no real funds.
+
+- [Realm Legends](https://github.com/mrj101-dotcom/Xgo-Realm-Legends) — full working ERC-1155 NFT token, crafting, royalties
+- [Plasma Contracts](https://github.com/mrj101-dotcom/Xgo-Plasma-Contracts) — 15 original plasma contracts + dictionary
+- [Government Contracts](https://github.com/mrj101-dotcom/Xgo-Government-Contracts) — voting, land registry, benefits, procurement, identity, treasury, licences, tax, grants, audit
+- [Mega Data Contracts](https://github.com/mrj101-dotcom/Xgo-Mega-Data-Contracts) — chunked data, vault, index, archive, stream, proof, market, backup
+- [Banking Contracts](https://github.com/mrj101-dotcom/Xgo-Banking-Contracts) — Australian banking: accounts, payments, loans, savings, KYC, compliance, cards, escrow, treasury, audit
+- [AI Contracts](https://github.com/mrj101-dotcom/Xgo-AI-Contracts) — model registry, data licences, inference records, agents, royalties, audit, marketplace, compute, governance, safety
+- [Cyber Gov Contracts](https://github.com/mrj101-dotcom/Xgo-Cyber-Gov-Contracts) — defensive cyber security for government: incidents, threat intel, vulns, audits, access, compliance, breach, certs, supply chain, response
+- [Smart Contracts Library](https://github.com/mrj101-dotcom/Xgo-Smart-Contracts-Library) — samples from the library
+
+## 📱 Apps
+
+Single-purpose apps, each kept separate — budgeting, recovery, fleet tracking, threat intel, shopping, recipes, local events, GPS, and more, including new builds from the 12 code ideas: 3D Space Modeler, Design System Generator, Building Fault Inspector, Content Repurposer, Data Visualiser, and the AI Business Scaler.
+
+Browse them all: https://github.com/mrj101-dotcom?tab=repositories
+
+## 🤝 Contributing
+
+Contributions are welcome via pull request — but **all changes need my approval**. See `CONTRIBUTING.md` in each repo, and `CODEOWNERS` — I review and merge every change myself. No direct pushes, no self-merging.
+
+## ⚠️ Honest limits
+
+- Demos are demos. No fake claims about live tracking, real money, real carriers, military certification, or beating Spotify / YouTube / ChatGPT.
+- Smart contracts are unaudited and educational. Testnet first, never real funds until audited.
+- No income promises. No sales promises.
+
+---
+
+© 2026 Joel Garland / Xgo — All rights reserved. Do not copy, redistribute or use commercially without permission.
