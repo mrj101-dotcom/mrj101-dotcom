@@ -37,11 +37,26 @@ Original, unaudited, educational contracts — testnet first, no mainnet deploym
 
 Single-purpose apps, each kept separate — budgeting, recovery, fleet tracking, threat intel, shopping, recipes, local events, GPS, and more, including new builds from the 12 code ideas: 3D Space Modeler, Design System Generator, Building Fault Inspector, Content Repurposer, Data Visualiser, and the AI Business Scaler.
 
+### 🛡️ Defensive security tools
+
+Original, defensive-only tools — they protect and teach, they do not hack:
+
+- **Xgo Wi-Fi Security Checker v1000.0** — spot fake / evil-twin networks, router hardening checklist with score, local password-strength check. No hacking, no password capture, no real scanning.
+- **Xgo Crypto Shield v1000.0** — RSA / quantum-risk readiness in plain English: rumour vs evidence, readiness checklist, key-size checker, migration planner. No real cryptography, no network calls.
+- **Xgo AI Security Bot** — [Xgo-AI-Security-Bot](https://github.com/mrj101-dotcom/Xgo-AI-Security-Bot) — live demo panel, demo data only, no real network viewing or blocking.
+- **Xgo Linux Package Checker v1000.0** — [Xgo-Linux-Package-Checker](https://github.com/mrj101-dotcom/Xgo-Linux-Package-Checker) — simulated apt download log, package search, safe-update checklist with score, sources safety guide. No real downloads, no shell execution.
+- **Xgo NoModem Lab v1000.0** — [Xgo-NoModem-Lab](https://github.com/mrj101-dotcom/Xgo-NoModem-Lab) — educational simulator of the ESP32-S3 software-defined 4G phone idea: simulated phone, I/Q waveform, demo cell scan, 4ms timing visualiser, SoftSIM explainer, legal lab-only checklist. No real cellular connection or carrier impersonation.
+
+### 🔍 Studying
+
+- **Ghidra** — [mrj101-dotcom/ghidra](https://github.com/mrj101-dotcom/ghidra) — my fork of the NSA's free reverse-engineering framework ([NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra)), licence and credit intact, for study.
+- **NoModem** — [mrj101-dotcom/NoModem](https://github.com/mrj101-dotcom/NoModem) — my fork of [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) (ESP32-S3 software-defined 4G), AGPL-3.0 licence and credit intact, for study.
+
 Browse them all: https://github.com/mrj101-dotcom?tab=repositories
 
 ## 🤝 Contributing
 
-Contributions are welcome via pull request — but **all changes need my approval**. See `CONTRIBUTING.md` in each repo, and `CODEOWNERS` — I review and merge every change myself. No direct pushes, no self-merging.
+Contributions are welcome — **please ask first** (open an issue and wait for my go-ahead), then send a pull request. **All changes need my approval**: see `CONTRIBUTING.md` in each repo, and `CODEOWNERS` — I review and merge every change myself. No direct pushes, no self-merging.
 
 ## ⚠️ Honest limits
 
