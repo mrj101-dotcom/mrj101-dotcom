@@ -4,6 +4,14 @@ I'm Joel Garland, from Coolum, Queensland, Australia. I build things under the *
 
 Everything here is original work, built and tested to work properly. Demos are labelled as demos, and nothing here is a claim to real money, real banking, or a real licence unless it says so in writing.
 
+## 🎬 Xgo packages promo video
+
+▶️ **[Watch the Xgo packages promo video](promo.mp4)** — 5 seconds, all the packages flying past.
+
+Also on Gumroad (free): https://moelicious7.gumroad.com/l/ungetn
+
+<video src="promo.mp4" controls width="360"></video>
+
 ## 🎮 Games I build
 
 | Game | What it is | Repo |
