@@ -6,16 +6,35 @@ Everything here is original work, built and tested to work properly. Demos are l
 
 ## 🚀 New & upgraded Xgo projects
 
-Fresh builds and upgrades to the new Xgo specifications — v1000.0, phone-first, tested, honest demo limits, local/offline-first where it fits:
+Fresh builds and upgrades to the new Xgo specifications — v1000.0, phone-first, tested, honest demo limits, local/offline-first where it fits. If a project helps you, a ⭐ star on its repo helps other people find it — thank you!
 
-- **Xgo Skynet Local AI Kit v1000.0** — run AI on your own computer: regulation watch, TRACE Act readiness, Qwen locally with Ollama, Hermes agent templates. Honest setup kit, no bundled models.
-  - ▶️ Live: https://mrj101-dotcom.github.io/Xgo-Skynet-Local-AI-Kit/
-  - Repo: https://github.com/mrj101-dotcom/Xgo-Skynet-Local-AI-Kit
-  - Gumroad US$19: https://moelicious7.gumroad.com/l/nkkkbi
-- **Xgo Wi-Fi Security Checker v1000.0** — ▶️ Live: https://mrj101-dotcom.github.io/Xgo-WiFi-Security-Checker/
-- **Xgo Crypto Shield v1000.0** — ▶️ Live: https://mrj101-dotcom.github.io/Xgo-Crypto-Shield/
-- **Xgo Linux Package Checker v1000.0** — ▶️ Live: https://mrj101-dotcom.github.io/Xgo-Linux-Package-Checker/
-- **Xgo NoModem Lab v1000.0** — ▶️ Live: https://mrj101-dotcom.github.io/Xgo-NoModem-Lab/
+### 🤖 Local AI (run AI on your own computer)
+- **Xgo Skynet Local AI Kit v1000.0** — regulation watch, TRACE Act readiness, Qwen locally with Ollama, Hermes agent templates. No bundled models.
+  - ▶️ Live: https://mrj101-dotcom.github.io/Xgo-Skynet-Local-AI-Kit/ · Repo: https://github.com/mrj101-dotcom/Xgo-Skynet-Local-AI-Kit · Gumroad US$19: https://moelicious7.gumroad.com/l/nkkkbi
+- **Xgo Offline AI Starter v1000.0** — beginner step-by-step to first offline chat.
+  - ▶️ Live: https://mrj101-dotcom.github.io/Xgo-Offline-AI-Starter/ · Repo: https://github.com/mrj101-dotcom/Xgo-Offline-AI-Starter · Gumroad US$19: https://moelicious7.gumroad.com/l/omrehj
+- **Xgo Local Model Vault v1000.0** — catalogue + 3-2-1 backup checklist for models you legally downloaded.
+  - ▶️ Live: https://mrj101-dotcom.github.io/Xgo-Local-Model-Vault/ · Repo: https://github.com/mrj101-dotcom/Xgo-Local-Model-Vault · Gumroad US$19: https://moelicious7.gumroad.com/l/dvpoby
+- **Xgo Agent Safety Guard v1000.0** — defensive checklist + safe templates for local agents. Runs no agents.
+  - ▶️ Live: https://mrj101-dotcom.github.io/Xgo-Agent-Safety-Guard/ · Repo: https://github.com/mrj101-dotcom/Xgo-Agent-Safety-Guard · Gumroad US$19: https://moelicious7.gumroad.com/l/saajal
+- **Xgo Prompt Vault v1000.0** — save your own prompts locally, no cloud.
+  - ▶️ Live: https://mrj101-dotcom.github.io/Xgo-Prompt-Vault/ · Repo: https://github.com/mrj101-dotcom/Xgo-Prompt-Vault
+- **Xgo AI Cost Saver v1000.0** — local vs cloud cost comparison from your own numbers.
+  - ▶️ Live: https://mrj101-dotcom.github.io/Xgo-AI-Cost-Saver/ · Repo: https://github.com/mrj101-dotcom/Xgo-AI-Cost-Saver
+- **Xgo AI Agents** — ▶️ Live: https://mrj101-dotcom.github.io/Xgo-AI-Agents/ · Repo: https://github.com/mrj101-dotcom/Xgo-AI-Agents
+- **Xgo Local AI Engines** — ▶️ Live: https://mrj101-dotcom.github.io/Xgo-Local-AI-Engines/ · Repo: https://github.com/mrj101-dotcom/Xgo-Local-AI-Engines
+
+### 🛡️ Defensive security (protect and teach, never hack)
+- **Xgo Defense Bot v1000.0** — SSH brute-force detector/blocker for Linux nftables, alert-only default.
+  - ▶️ Live: https://mrj101-dotcom.github.io/Xgo-Defense-Bot/ · Repo: https://github.com/mrj101-dotcom/Xgo-Defense-Bot
+- **Xgo Wi-Fi Security Checker v1000.0** — ▶️ Live: https://mrj101-dotcom.github.io/Xgo-WiFi-Security-Checker/ · Repo: https://github.com/mrj101-dotcom/Xgo-WiFi-Security-Checker
+- **Xgo Crypto Shield v1000.0** — ▶️ Live: https://mrj101-dotcom.github.io/Xgo-Crypto-Shield/ · Repo: https://github.com/mrj101-dotcom/Xgo-Crypto-Shield
+- **Xgo Linux Package Checker v1000.0** — ▶️ Live: https://mrj101-dotcom.github.io/Xgo-Linux-Package-Checker/ · Repo: https://github.com/mrj101-dotcom/Xgo-Linux-Package-Checker
+- **Xgo NoModem Lab v1000.0** — ▶️ Live: https://mrj101-dotcom.github.io/Xgo-NoModem-Lab/ · Repo: https://github.com/mrj101-dotcom/Xgo-NoModem-Lab
+- **Xgo AI Security Bot** — ▶️ Live: https://mrj101-dotcom.github.io/Xgo-AI-Security-Bot/ · Repo: https://github.com/mrj101-dotcom/Xgo-AI-Security-Bot
+- **Xgo AI SOC Bot** — ▶️ Live: https://mrj101-dotcom.github.io/Xgo-AI-SOC-Bot/ · Repo: https://github.com/mrj101-dotcom/Xgo-AI-SOC-Bot
+- **Xgo Local Log Reader** — ▶️ Live: https://mrj101-dotcom.github.io/Xgo-Local-Log-Reader/ · Repo: https://github.com/mrj101-dotcom/Xgo-Local-Log-Reader
+- **Xgo Privacy Checklist v1000.0** — 30-step privacy hardening, no scanning. Repo: https://github.com/mrj101-dotcom/Xgo-Privacy-Checklist
 
 Please ask first before coding on any project — open an issue, wait for my go-ahead, then pull request only. I review and merge every change myself.
 
