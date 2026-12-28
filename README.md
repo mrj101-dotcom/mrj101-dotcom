@@ -4,6 +4,21 @@ I'm Joel Garland, from Coolum, Queensland, Australia. I build things under the *
 
 Everything here is original work, built and tested to work properly. Demos are labelled as demos, and nothing here is a claim to real money, real banking, or a real licence unless it says so in writing.
 
+## 🚀 New & upgraded Xgo projects
+
+Fresh builds and upgrades to the new Xgo specifications — v1000.0, phone-first, tested, honest demo limits, local/offline-first where it fits:
+
+- **Xgo Skynet Local AI Kit v1000.0** — run AI on your own computer: regulation watch, TRACE Act readiness, Qwen locally with Ollama, Hermes agent templates. Honest setup kit, no bundled models.
+  - ▶️ Live: https://mrj101-dotcom.github.io/Xgo-Skynet-Local-AI-Kit/
+  - Repo: https://github.com/mrj101-dotcom/Xgo-Skynet-Local-AI-Kit
+  - Gumroad US$19: https://moelicious7.gumroad.com/l/nkkkbi
+- **Xgo Wi-Fi Security Checker v1000.0** — ▶️ Live: https://mrj101-dotcom.github.io/Xgo-WiFi-Security-Checker/
+- **Xgo Crypto Shield v1000.0** — ▶️ Live: https://mrj101-dotcom.github.io/Xgo-Crypto-Shield/
+- **Xgo Linux Package Checker v1000.0** — ▶️ Live: https://mrj101-dotcom.github.io/Xgo-Linux-Package-Checker/
+- **Xgo NoModem Lab v1000.0** — ▶️ Live: https://mrj101-dotcom.github.io/Xgo-NoModem-Lab/
+
+Please ask first before coding on any project — open an issue, wait for my go-ahead, then pull request only. I review and merge every change myself.
+
 ## 🎮 Games I build
 
 | Game | What it is | Repo |
