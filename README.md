@@ -34,7 +34,8 @@ Fresh builds and upgrades to the new Xgo specifications — v1000.0, phone-first
 - **Xgo AI Security Bot** — ▶️ Live: https://mrj101-dotcom.github.io/Xgo-AI-Security-Bot/ · Repo: https://github.com/mrj101-dotcom/Xgo-AI-Security-Bot
 - **Xgo AI SOC Bot** — ▶️ Live: https://mrj101-dotcom.github.io/Xgo-AI-SOC-Bot/ · Repo: https://github.com/mrj101-dotcom/Xgo-AI-SOC-Bot
 - **Xgo Local Log Reader** — ▶️ Live: https://mrj101-dotcom.github.io/Xgo-Local-Log-Reader/ · Repo: https://github.com/mrj101-dotcom/Xgo-Local-Log-Reader
-- **Xgo Privacy Checklist v1000.0** — 30-step privacy hardening, no scanning. Repo: https://github.com/mrj101-dotcom/Xgo-Privacy-Checklist
+- **Xgo Privacy Checklist v1000.0** — 30-step privacy hardening, no scanning.
+  - ▶️ Live: https://mrj101-dotcom.github.io/Xgo-Privacy-Checklist/ · Repo: https://github.com/mrj101-dotcom/Xgo-Privacy-Checklist
 
 Please ask first before coding on any project — open an issue, wait for my go-ahead, then pull request only. I review and merge every change myself.
 
